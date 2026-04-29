@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "jsExpo",
+    "slug": "jsExpo",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "icon": "",
+    "scheme": "jsexpo",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "edgeToEdgeEnabled": false,
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": false,
+      "package": "com.snooze33.jsExpo"
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": ""
+    },
+    "plugins": [
+      "expo-font",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e64a31c7-9782-4aa7-834e-221a2060e646"
+      }
+    },
+    "owner": "uhkirruh",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/e64a31c7-9782-4aa7-834e-221a2060e646"
+    }
+  }
+}
